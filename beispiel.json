@@ -1,0 +1,157 @@
+{
+  "_hinweis": "Alle Beträge im deutschen Format (z.B. 250,27). Leere Felder = 0,00 oder leer lassen.",
+  "personendaten": {
+    "vorname": "",
+    "nachname": "",
+    "geburtsdatum": "",
+    "bg_nummer": ""
+  },
+  "selbststaendige_person": {
+    "_hinweis": "Falls identisch mit antragstellender Person, kann dieser Abschnitt weggelassen werden",
+    "vorname": "",
+    "nachname": "",
+    "geburtsdatum": ""
+  },
+  "zeitraum": {
+    "von": "",
+    "bis": "",
+    "abschliessend": true,
+    "_hinweis_abschliessend": "true = abschließend, false = vorläufig"
+  },
+  "tabellen_angaben": {
+    "abschliessend": true,
+    "_hinweis": "Angaben in den Tabellen: abschließend oder vorläufig"
+  },
+  "unternehmen": {
+    "firmenname": "",
+    "strasse": "",
+    "hausnummer": "",
+    "plz": "",
+    "ort": "",
+    "gewerbe": "",
+    "beginn": "",
+    "ende": "",
+    "rechtsform": ""
+  },
+  "weitere_angaben": {
+    "wohnstaette_gewerblich": false,
+    "anzahl_raeume": "",
+    "flaeche_qm": "",
+    "produkte_kostenfrei": false,
+    "personal_beschaeftigt": false,
+    "anzahl_beschaeftigte": "",
+    "weiteres_personal_geplant": false,
+    "anzahl_weiteres_personal": "",
+    "einstellung_ab": "",
+    "umsatzsteuerpflichtig": true,
+    "zuschuesse": false,
+    "zuschuesse_beantragt": false,
+    "darlehen": false,
+    "darlehen_hoehe": "",
+    "darlehen_geldeingang": "",
+    "darlehen_rueckzahlung_beginn": "",
+    "darlehen_tilgungsrate": "",
+    "darlehen_betriebsausgaben_art": "",
+    "darlehen_betriebsausgaben_hoehe": ""
+  },
+  "fahrzeug": {
+    "kilometer_betrieblich": "",
+    "kilometer_privat": "",
+    "strecke_wohnung_betrieb_km": "",
+    "arbeitstage_pro_woche": ""
+  },
+  "verpflegung": {
+    "mehraufwand_arbeitstage_monat": "",
+    "_hinweis": "Anzahl Arbeitstage im Monat mit Mehraufwendungen für Verpflegung"
+  },
+  "weitere_punkte": {
+    "kind_nicht_wohnhaft": null,
+    "_hinweis_kind": "true/false - Kind wohnt nicht in der BG",
+    "unterhalt_zahlungen": null,
+    "_hinweis_unterhalt": "true/false - Unterhaltszahlungen",
+    "ausgaben_fahrtkosten": null,
+    "_hinweis_fahrt": "true/false - Ausgaben für Fahrtkosten",
+    "mehraufwand_verpflegung": null,
+    "_hinweis_verpflegung": "true/false - Mehraufwand für Verpflegung"
+  },
+  "betriebseinnahmen": {
+    "monate": ["", "", "", "", "", ""],
+    "_hinweis_monate": "6 Monate - werden als Spaltenüberschriften verwendet",
+    "A1_betriebseinnahmen": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "A2_privatentnahmen_waren": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "A3_sonstige_einnahmen": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "A4_zuwendungen_dritte": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "A5_1_vereinnahmte_ust": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "A5_2_ust_privatentnahmen": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "A5_3_erstattete_ust": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "anmerkungen": ""
+  },
+  "betriebsausgaben_teil1": {
+    "_hinweis": "Tabelle B Teil1 - Grundlegende Betriebsausgaben",
+    "B1_wareneinkauf": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B2_1_personalkosten_vollzeit": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B2_2_personalkosten_teilzeit": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B2_3_personalkosten_geringfuegig": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B2_4_personalkosten_familie": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B3_raumkosten": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B4_versicherungen": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B5_werbung": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "anmerkungen": ""
+  },
+  "betriebsausgaben_teil2": {
+    "_hinweis": "Tabelle B Teil2 - KFZ, Reisekosten, Investitionen",
+    "B6_1_kfz_steuern": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B6_2_kfz_versicherung": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B6_3_kfz_betriebskosten": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B6_4_kfz_reparatur": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "abzueglich_privat_km": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B6_5_privat_kfz_betrieblich": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B7_1_reise_uebernachtung": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B7_2_reise_nebenkosten": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B7_3_reise_verkehrsmittel": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B8_investitionen": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B9_investitionen_zuwendungen": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B10_abschreibungen": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B10_2_geschaeftswert": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B10_3_sonst_abschreibungen": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "anmerkungen": ""
+  },
+  "betriebsausgaben_teil3": {
+    "_hinweis": "Tabelle B Teil3 - Sonstige Ausgaben, Darlehen, USt",
+    "B11_telefonkosten": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B12_beratungskosten": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B13_beitraege": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B14_1_sonstige_1": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B14_2_sonstige_2": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B14_3_sonstige_3": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B14_4_sonstige_4": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B14_5_weitere_ausgaben": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B15_einlagen": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B16_tilgung_darlehen": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B17_gezahlte_vorsteuer": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "B18_gezahlte_ust": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "anmerkungen": ""
+  },
+  "tabelle_c": {
+    "_hinweis": "Absetzungen vom Einkommen",
+    "C1_steuer_vorauszahlungen": {"betrag": "", "rhythmus": ""},
+    "C2_pflichtbeitraege_kv_pv_rv": {"betrag": "", "rhythmus": ""},
+    "C3_private_kv_pv": {"betrag": "", "rhythmus": ""},
+    "C4_beitraege_rv": {"betrag": "", "rhythmus": ""},
+    "C5_lebensversicherung": {"betrag": "", "rhythmus": ""},
+    "C6_versorgungseinrichtung": {"betrag": "", "rhythmus": ""},
+    "C7_kfz_haftpflicht": {"betrag": "", "rhythmus": ""},
+    "C8_gesetzl_versicherungen": {"betrag": "", "rhythmus": ""},
+    "C9_riester_rente": {"betrag": "", "rhythmus": ""},
+    "C10_sonstige": {"betrag": "", "rhythmus": ""},
+    "anmerkungen": ""
+  },
+  "unterschriften": {
+    "_hinweis": "Unterschriften - Datum leer lassen für handschriftliche Unterschrift",
+    "datum_antragstellend": "",
+    "datum_betreuer": "",
+    "vorname_selbststaendig": "",
+    "nachname_selbststaendig": "",
+    "datum_selbststaendig": ""
+  }
+}
